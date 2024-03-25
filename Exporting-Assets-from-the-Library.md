@@ -1,5 +1,3 @@
-# Exporting Assets from the Library
-
 Exporting assets from the library is done using the `export` subcommand.
 
 The command supports a whole bunch of configuration options that are listed 
