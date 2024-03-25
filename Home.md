@@ -1,5 +1,3 @@
-# Welcome to the apple-photos-export wiki!
-
 The Photos Library is a package that contains an SQLite database and a directory structure with the actual image and 
 video files. 
 
