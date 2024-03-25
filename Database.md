@@ -1,5 +1,3 @@
-# Database Structure
-
 > [!NOTE]
 > The following information has been gathered by reverse-engineering the
 > `.photoslibrary` database-file. It is still WIP and not complete by any means.
