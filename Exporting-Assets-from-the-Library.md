@@ -8,7 +8,7 @@ assets into the target directory, without a specific structure or other
 configuration options:
 
 ```shell
-$ apple-photos-export [library_path] export [output_path]
+$ apple-photos-export export [library_path] [output_path]
 ````
 
 ## Configuration options
@@ -42,7 +42,7 @@ Here's a collection of useful export configurations:
 - Groups the assets in a `Year/Month/Album` structure
 
 ```shell
-$ apple-photos-export [library_path] export [output_path] -MHr
+$ apple-photos-export export [library_path] [output_path] -MHr
 ```
 
 ### Export hidden files only
@@ -51,5 +51,5 @@ $ apple-photos-export [library_path] export [output_path] -MHr
 - Includes all hidden assets using the `-H` flag
 
 ```shell
-$ apple-photos-export [library_path] export [output_path] -i -H
+$ apple-photos-export export [library_path] [output_path] -i -H
 ```

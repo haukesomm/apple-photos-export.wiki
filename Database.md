@@ -19,9 +19,9 @@
 
 #### Columns
 
-| Column       | Type | Description                                                                           |
-| ------------ | - | ------------------------------------------------------------------------------------- |
-| `Z_PK`       | `INT` | ID of the asset (primary key)                                                         |
+| Column       | Type      | Description                                                                           |
+| ------------ | --------- | ------------------------------------------------------------------------------------- |
+| `Z_PK`       | `INT`     | ID of the asset (primary key)                                                         |
 | `ZDIRECTORY` | `VARCHAR` | Internal directory the asset is stored in. Subdirectory of `<library_file>/originals` |
 | `ZFILENAME`  | `VARCHAR` | Internal file name of the asset                                                       |
 
@@ -39,6 +39,7 @@
 | `ZTITLE`        | `VARCHAR` | Name of the album                           |
 | `ZPARENTFOLDER` | `INT`     | ID (`Z_PK`) of the parent album, if present |
 | `ZKIND`         | `INT`     | Type of the album. More information below.  |
+| `ZTRASHEDSTATE` | `INT`     | `1` if the album is trashed, `0` otherwise  |
 
 #### Album kinds
 
